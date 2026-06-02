@@ -1,0 +1,34 @@
+package model;
+
+public enum MessageType {
+    ACK,
+    ERROR,
+
+    BOOTSTRAP_REGISTER,
+    BOOTSTRAP_REPLY,
+
+    JOIN,
+    JOIN_REPLY,
+    MEMBERSHIP_UPDATE,
+    LEAVE,
+    ROUTE,
+
+    PING,
+    PONG,
+    CHECK_NODE,
+    CHECK_REPLY,
+
+    LIST_ITEM,
+    INDEX_ITEM,
+    REPLICATE_ITEM,
+    TRANSFER_ITEMS,
+    SEARCH,
+    SEARCH_REPLY,
+    SUBSCRIBE,
+    NOTIFY,
+    BUY_APPLY,
+    BUY_RESULT,
+
+    MUTEX_REQUEST,
+    MUTEX_REPLY
+}
