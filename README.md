@@ -1,4 +1,4 @@
-# PeerMarket
+# 🕸️ PeerMarket
 
 PeerMarket is a decentralized marketplace for buying and selling items. Every user runs as a peer node that stores, searches, replicates, and updates marketplace data through the network.
 
